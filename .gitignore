@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+
+# Credentials and authentication
+credentials.json
+secrets.json
+passwords.txt
+tokens.txt
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Sensitive evidence
+Private-Evidence/
+Raw-Exports/
+Unredacted-Screenshots/
+Sensitive-Data/
+
+# Temporary Microsoft Office files
+~$*.xlsx
+~$*.docx
+*.tmp
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary assessment files
+*.bak
+*.temp

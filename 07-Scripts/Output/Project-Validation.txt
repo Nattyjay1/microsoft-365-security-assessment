@@ -1,0 +1,41 @@
+﻿PROJECT STRUCTURE VALIDATION
+UTC: 2026-12-07T03:33:00.5899150Z
+[PASS] 01-Project-Scope/Project-Scope.md
+[PASS] 02-Security-Assessment/Security-Control-Checklist.xlsx
+[PASS] 02-Security-Assessment/Administrator-MFA-Assessment.md
+[PASS] 02-Security-Assessment/Microsoft-Defender-Portal-Assessment.md
+[MISSING OR EMPTY] 03-Evidence/Sanitized-Screenshot-Checklist.md
+[PASS] 04-Risk-Assessment/Risk-Register.xlsx
+[PASS] 05-Remediation/Remediation-Plan.md
+[PASS] 06-Final-Report/Security-Assessment-Report.pdf
+[PASS] README.md
+[PASS] .gitignore
+[PASS] 07-Scripts/01-Verify-ProjectStructure.ps1
+[PASS] 07-Scripts/02-Export-AntiSpamPolicy.ps1
+[PASS] 07-Scripts/03-Generate-RemediationSummary.ps1
+[PASS] 07-Scripts/04-Export-EntraUserInventory.ps1
+[PASS] 07-Scripts/README.md
+[PASS] 03-Evidence/Before-Remediation/Admin-Role-Assignment.png
+[PASS] 03-Evidence/Before-Remediation/03-Security-Defaults.png
+[PASS] 03-Evidence/Before-Remediation/05-Authentication-Methods-Policy.png
+[PASS] 03-Evidence/Before-Remediation/07-Sign-In-Events.png
+[PASS] 03-Evidence/Before-Remediation/08-Admin-MFA-Authentication-Failure.png
+[PASS] 03-Evidence/Before-Remediation/09-Admin-MFA-Authentication-Success.png
+[PASS] 03-Evidence/Before-Remediation/12-MFA-Registration-Reassessment.png
+[PASS] 03-Evidence/Before-Remediation/13-Initial-User-Inventory.png
+[PASS] 03-Evidence/Before-Remediation/14-Secure-Score-Baseline.png
+[MISSING OR EMPTY] 03-Evidence/Before-Remediation/15-Security-Recommendations.png
+[PASS] 03-Evidence/Before-Remediation/16-Preset-Security-Policies.png
+[PASS] 03-Evidence/Before-Remediation/17-Anti-Phishing.png
+[PASS] 03-Evidence/Before-Remediation/18-Configuration-Analyzer.png
+[PASS] 03-Evidence/After-Remediation/01-Anti-Spam-Policy-Remediated.png
+[PASS] 03-Evidence/After-Remediation/01B-Bulk-Email-Threshold.png
+[PASS] 03-Evidence/After-Remediation/01C-Quarantine-Retention.png
+[PASS] 03-Evidence/After-Remediation/02-Configuration-Analyzer-After.png
+[PASS] 03-Evidence/After-Remediation/03-Configuration-Drift-History.png
+[PASS] 03-Evidence/After-Remediation/04-Secure-Score-After.png
+[PASS] 03-Evidence/After-Remediation/05-Security-Recommendations-After.png
+[MISSING OR EMPTY] 03-Evidence/Portal-Exploration/01-Microsoft-Defender-Homepage.png
+Files present: 33/36
+Missing or empty: 3
+Checks existence and nonzero size only; not content or sanitization.

@@ -1,0 +1,10 @@
+﻿REMEDIATION SUMMARY
+Source: documented measurements, not a live cloud query.
+Recommendations before: 18
+Recommendations after: 14
+Net reduction: 4
+Reduction percent: 22.22
+Secure Score before: 37.44%
+Secure Score after: 37.44%
+Score change (percentage points): 0.00
+Counts do not measure breach probability or prove mail-flow effectiveness.

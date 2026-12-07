@@ -1,0 +1,5 @@
+﻿"Setting","Actual","Target","Status","CheckedUTC"
+"HighConfidenceSpamAction","Quarantine","Quarantine","Pass","2026-12-07T02:45:17.2126059Z"
+"PhishSpamAction","Quarantine","Quarantine","Pass","2026-12-07T02:45:17.2126059Z"
+"BulkThreshold","6","6","Pass","2026-12-07T02:45:17.2126059Z"
+"QuarantineRetentionPeriod","30","30","Pass","2026-12-07T02:45:17.2126059Z"
