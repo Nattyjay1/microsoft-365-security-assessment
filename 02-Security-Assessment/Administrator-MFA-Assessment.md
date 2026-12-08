@@ -1,7 +1,7 @@
 # Administrator MFA Assessment
 
-**Project:** M365-SA-001 | **Analyst:** Jayson M. Nati  
-**Environment:** Personal Microsoft 365 lab | **Review:** December 3–4, 2026
+Project: M365-SA-001 | Analyst: Jayson M. Nati  
+Environment: Personal Microsoft 365 lab | Review: December 3–4, 2026
 
 ## Objective and method
 Review privileged identity, authentication policy, registration reporting and interactive sign-in evidence. Read-only configuration and log inspection; no intentional remediation.
@@ -52,3 +52,8 @@ Registration coverage cannot be calculated. Reporting discrepancy root cause is 
 
 ## December 7 automation follow-up
 Microsoft Graph output `07-Scripts/Output/Entra-User-Inventory-Sanitized.csv` contains one directory user (User-001), collected at 03:24 UTC. E25 supports the inventory export. This confirms the count only, not MFA registration or role assignments. A fresh PowerShell process resolved the reported authentication-library conflict; the precise dependency cause was not independently established.
+
+
+## December 8 Secure Score follow-up
+
+Microsoft Secure Score rose from 37.44% (79/211) to 57.35% (156/272). Identity-related recommendations received points when their applicability changed; the exported history does not prove individual MFA registration, effective Conditional Access coverage, or manual implementation. The original identity observations, control statuses and limitations remain unchanged. See the [follow-up assessment report](../06-Final-Report/Follow-Up-Security-Assessment-2026-12-08.md) and [FU-07 history export](../03-Evidence/After-Remediation/Follow-Up-2026-12-08/07-Secure-Score-History-2026-12-08.csv).

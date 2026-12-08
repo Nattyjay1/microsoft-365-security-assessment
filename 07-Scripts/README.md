@@ -1,6 +1,6 @@
 # PowerShell automation | Microsoft 365 security lab
 
-Four scripts supplement the December 6, 2026 assessment. Scripts 01 and 03 run locally; 02 and 04 query the authorized personal lab only. No script modifies tenant security policies. Graph sign-in may request consent to delegated directory read access. Outputs are generated only when you run the scripts; no sample output is represented as live evidence.
+Four scripts supplement the original December 3–7, 2026 assessment. Scripts 01 and 03 run locally; 02 and 04 query the authorized personal lab only. No script modifies tenant security policies. Graph sign-in may request consent to delegated directory read access. Outputs are generated only when you run the scripts; no sample output is represented as live evidence.
 
 ## 1. Install and run (Windows 11 / VS Code)
 
@@ -23,7 +23,7 @@ Do not override enforced organizational policies. No administrator elevation is 
 .\07-Scripts\03-Generate-RemediationSummary.ps1
 ```
 
-01 checks 36 nonempty required files (21 screenshots + 10 existing project files + 5 script files). The editable Word report, interview notes and automation screenshots are optional and not counted. Missing items are reported; no files are created to simulate evidence. 03 calculates the documented baseline: 18 to 14, net reduction 4, 22.22%, Secure Score 37.44% to 37.44%, 0 percentage points. This is arithmetic on supplied observations, not live verification.
+01 checks 36 nonempty required files (21 screenshots + 10 existing project files + 5 script files). The editable Word report, interview notes and automation screenshots are optional and not counted. Missing items are reported; no files are created to simulate evidence. 03 calculates the documented original baseline and immediate post-remediation results: 18 to 14, net reduction 4, 22.22%, Secure Score 37.44% to 37.44%, 0 percentage points. This is arithmetic on supplied observations, not live verification.
 
 ### Run live anti-spam validation
 
@@ -85,3 +85,8 @@ All four belong under `03-Evidence/Automation-Validation/`. Review generated CSV
 ## 5. Validation limits
 
 Scripts were authored and statically reviewed, not executed against your tenant or tested in a PowerShell runtime in the authoring environment. If installation or connection fails, proceed with local automation and document the blocker. No fabricated execution logs are included.
+
+
+## 6. December 8 follow-up and historical outputs
+
+The original script execution records are retained unchanged. E22 and Project-Validation.txt record 33/36 at the historical run; offline reconciliation of the two remaining filename discrepancies confirms 36/36 original expected nonempty files. Script 01 still checks only its original inventory and does not count the new follow-up evidence. Do not rerun scripts merely to replace historical outputs. Script 03 correctly records 37.44% to 37.44% for the original measurement; the later 57.35% (156/272) was observed separately in Defender. No new PowerShell execution is claimed. See the [follow-up report](../06-Final-Report/Follow-Up-Security-Assessment-2026-12-08.md) and [evidence register](../03-Evidence/Sanitized-Screenshot-Checklist.md).

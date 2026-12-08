@@ -1,0 +1,76 @@
+﻿Date/Time,Activity,Resulting points,Category,Attributed to
+2026-12-07T00:00:00.000Z,"5.00 points gained by completing Turn on Microsoft Defender for Office 365 in SharePoint, OneDrive, and Microsoft Teams. Great work!​",'	5/5,Apps,System
+2026-12-07T00:00:00.000Z,5.00 points gained by completing Turn on Safe Documents for Office Clients. Great work!​,'	5/5,Apps,System
+2026-12-07T00:00:00.000Z,5.00 points gained by completing Set action to take on high confidence spam detection. Great work!​,'	5/5,Apps,System
+2026-12-07T00:00:00.000Z,5.00 points gained by completing Set action to take on phishing detection. Great work!​,'	5/5,Apps,System
+2026-12-07T00:00:00.000Z,1.00 points gained by completing Retain spam in quarantine for 30 days. Great work!​,'	1/1,Apps,System
+2026-12-07T00:00:00.000Z,1.00 points gained by completing Set the email bulk complaint level (BCL) threshold to be 6 or lower. Great work!​,'	1/1,Apps,System
+2026-12-07T00:00:00.000Z,'+5.00 points score change because Change password for accounts with leaked credentials has become relevant,'	5/5,Identity,System
+2026-12-07T00:00:00.000Z,'-0.00 points score change because Ensure user consent to apps accessing company data on their behalf is not allowed has become relevant,'	0/4,Identity,System
+2026-12-07T00:00:00.000Z,'+8.00 points score change because Ensure the 'Password expiration policy' is set to 'Set passwords to never expire (recommended)' has become relevant,'	8/8,Identity,System
+2026-12-07T00:00:00.000Z,'+1.00 points score change because Ensure 'Self service password reset enabled' is set to 'All' has become relevant,'	1/1,Identity,System
+2026-12-07T00:00:00.000Z,'+8.00 points score change because Enable Conditional Access policies to block legacy authentication has become relevant,'	8/8,Identity,System
+2026-12-07T00:00:00.000Z,'+9.00 points score change because Ensure multifactor authentication is enabled for all users has become relevant,'	9/9,Identity,System
+2026-12-07T00:00:00.000Z,'+10.00 points score change because Ensure multifactor authentication is enabled for all users in administrative roles has become relevant,'	10/10,Identity,System
+2026-12-07T00:00:00.000Z,'+7.00 points score change because Enable Microsoft Entra ID Identity Protection sign-in risk policies has become relevant,'	7/7,Identity,System
+2026-12-07T00:00:00.000Z,'+7.00 points score change because Enable Microsoft Entra ID Identity Protection user risk policies has become relevant,'	7/7,Identity,System
+2026-12-07T00:00:00.000Z,'+0.00 points score change because Designate more than one global admin has become relevant,'	0/1,Identity,System
+2026-12-07T00:00:00.000Z,'+0.00 points score change because Use least privileged administrative roles has become relevant,'	0/1,Identity,System
+2026-12-05T00:00:00.000Z,5.00 points gained by completing Ensure DLP policies are enabled. Great work!​,'	5/5,Data,System
+2026-12-04T00:00:00.000Z,"'-0.00 points score change because Turn on Microsoft Defender for Office 365 in SharePoint, OneDrive, and Microsoft Teams has become relevant",'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure DLP policies are enabled has become relevant,'	0/5,Data,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure 'External sharing' of calendars is not available has become relevant,'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Turn on Safe Documents for Office Clients has become relevant,'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Don't add allowed IP addresses in the connection filter policy  has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Extend M365 sensitivity labeling to assets in Microsoft Purview data map has become relevant,'	0/1,Data,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Ensure the customer lockbox feature is enabled has become relevant,'	0/1,Apps,System
+2026-12-04T00:00:00.000Z,'+3.00 points score change because Ensure modern authentication for Exchange Online is enabled has become relevant,'	3/3,Identity,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure MailTips are enabled for end users has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'+3.00 points score change because Ensure Spam confidence level (SCL) is configured in mail transport rules with specific domains has become relevant,'	3/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure Microsoft 365 audit log search is Enabled has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure mailbox auditing for all users is Enabled has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure additional storage providers are restricted in Outlook on the web has become relevant,'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure users installing Outlook add-ins is not allowed has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Create zero-hour auto purge policies for spam messages has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+3.00 points score change because Create zero-hour auto purge policies for phishing messages has become relevant,'	3/3,Apps,System
+2026-12-04T00:00:00.000Z,'+6.00 points score change because Create zero-hour auto purge policies for malware has become relevant,'	6/6,Apps,System
+2026-12-04T00:00:00.000Z,'+8.00 points score change because Turn on Safe Attachments in block mode has become relevant,'	8/8,Apps,System
+2026-12-04T00:00:00.000Z,'+9.00 points score change because Create Safe Links policies for email messages has become relevant,'	9/9,Apps,System
+2026-12-04T00:00:00.000Z,'+5.00 points score change because Ensure the Common Attachment Types Filter is enabled has become relevant,'	5/5,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Publish M365 sensitivity label data classification policies has become relevant,'	0/2,Data,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Ensure that Auto-labeling data classification policies are set up and used has become relevant,'	0/1,Data,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Set action to take on high confidence spam detection has become relevant,'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Set action to take on phishing detection has become relevant,'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'+5.00 points score change because Set action to take on high confidence phishing detection has become relevant,'	5/5,Apps,System
+2026-12-04T00:00:00.000Z,'+3.00 points score change because Set action to take on bulk spam detection has become relevant,'	3/3,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Retain spam in quarantine for 30 days has become relevant,'	0/1,Apps,System
+2026-12-04T00:00:00.000Z,'+2.00 points score change because Ensure that no sender domains are allowed for anti-spam policies has become relevant,'	2/2,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Set the email bulk complaint level (BCL) threshold to be 6 or lower has become relevant,'	0/1,Apps,System
+2026-12-04T00:00:00.000Z,'+5.00 points score change because Set action to take on spam detection has become relevant,'	5/5,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Set automatic email forwarding rules to be system controlled has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Set maximum number of external recipients that a user can email per hour has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Set maximum number of internal recipients that a user can send to within an hour has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Set a daily message limit has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Block users who reached the message limit has become relevant,'	0/1,Apps,System
+2026-12-04T00:00:00.000Z,'+8.00 points score change because Ensure that mailbox intelligence is enabled has become relevant,'	8/8,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure that intelligence for impersonation protection is enabled has become relevant,'	0/8,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Move messages that are detected as impersonated users by mailbox intelligence has become relevant,'	0/8,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Enable impersonated domain protection has become relevant,'	0/8,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Set the phishing email level threshold at 2 or higher has become relevant,'	0/8,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Enable the domain impersonation safety tip has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Enable the user impersonation safety tip has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Quarantine messages that are detected from impersonated domains has become relevant,'	0/6,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Quarantine messages that are detected from impersonated users has become relevant,'	0/6,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Enable impersonated user protection has become relevant,'	0/8,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Enable the user impersonation unusual characters safety tip  has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure Exchange Online Spam Policies are set to notify administrators has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'+5.00 points score change because Ensure Safe Attachments policy is enabled has become relevant,'	5/5,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure Safe Links for Office Applications is Enabled has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure that an anti-phishing policy has been created has become relevant,'	0/3,Apps,System
+2026-12-04T00:00:00.000Z,'-0.00 points score change because Ensure all forms of mail forwarding are blocked and/or disabled has become relevant,'	0/5,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Restrict anonymous users from joining meetings has become relevant,'	0/1,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Restrict dial-in users from bypassing a meeting lobby  has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Limit external participants from having control in a Teams meeting has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+1.00 points score change because Restrict anonymous users from starting Teams meetings has become relevant,'	1/1,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Only invited users should be automatically admitted to Teams meetings has become relevant,'	0/2,Apps,System
+2026-12-04T00:00:00.000Z,'+0.00 points score change because Configure which users are allowed to present in Teams meetings has become relevant,'	0/2,Apps,System
